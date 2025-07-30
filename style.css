@@ -1,0 +1,136 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-size: 100% 120%;
+    background-image: url(/img-registro/f3.jfif);
+    font-family: "poppins", sans-serif;
+}
+
+.form {
+    width: 400px;
+    color: #fff;
+    border-radius: 20px;
+    padding: 30px;
+    margin: auto;
+    margin-top: 70px;
+    background: transparent;
+    backdrop-filter: blur(5px);
+    border: 2px solid rgba(255, 255, 255, .2);
+}
+
+.form h1 {
+    font-size: 28px;
+    text-align: center;
+    margin-bottom: 20px;
+    font-family: "nabla";
+}
+
+.form .casilla {
+    position: relative;
+    width: 100%;
+    height: auto;
+    margin: 16px 0;
+}
+
+input.casilla,
+select.casilla {
+    width: 100%;
+    background: transparent;
+    border: none;
+    outline: none;
+    color: #fff;
+    border: 2px solid rgba(255, 255, 255, .2);
+    border-radius: 30px;
+    font-size: 16px;
+    padding: 14px 20px;
+    font-family: "poppins", sans-serif;
+    appearance: none;
+}
+
+input.casilla::placeholder {
+    color: #fff;
+}
+
+select.casilla {
+    background-color: rgba(255, 255, 255, 0.1);
+    color: #fff;
+    cursor: pointer;
+}
+
+select.casilla option {
+    background-color: #222;
+    color: #fff;
+}
+
+label {
+    display: block;
+    margin-top: 12px;
+    font-size: 14px;
+    color: #fff;
+    font-family: "poppins", sans-serif;
+}
+
+.form .permisos {
+    display: flex;
+    justify-content: space-between;
+    font-size: 15px;
+    margin: 10px 0 17px;
+}
+
+.permisos input {
+    accent-color: #fff;
+    margin-right: 7px;
+}
+
+.permisos a {
+    color: #fff;
+    text-decoration: none;
+}
+
+.permisos a:hover {
+    text-decoration: underline;
+}
+
+.form .Registro {
+    width: 100%;
+    height: 45px;
+    background: rgb(61, 4, 4);
+    border: none;
+    outline: none;
+    border-radius: 50px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, .1);
+    cursor: pointer;
+    font-size: 20px;
+    color: #fff;
+    font-weight: 600;
+    font-family: "nabla";
+    margin: 20px 0;
+    transition: 0.3s ease-in-out;
+}
+
+.Registro:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 0 15px rgba(247, 203, 9, 0.7);
+}
+
+.form .link-registro {
+    text-align: center;
+    font-size: 16.9px;
+    margin: 31px 0 1px;
+}
+
+.link-registro a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: 600;
+    font-family: "poppins", sans-serif;
+}
+
+.link-registro a:hover {
+    text-decoration: underline;
+}
+

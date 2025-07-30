@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="/sword-of-the-lord/Registro/Style.Css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Jersey+10&family=Jersey+15&family=Nabla&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css">
+<title>Registro de Personaje</title>
+</head>
+<body>
+<section class="form">
+    <h1>Registrar Personaje</h1>
+
+    <form action="http://localhost:8080/registrar" method="post">
+    <input class="casilla" type="text" name="nombre" placeholder="Nombre" required>
+    <input class="casilla" type="number" name="cantidadVida" placeholder="Cantidad de Vida" required>
+    <input class="casilla" type="number" name="poderAtaque" placeholder="Poder de Ataque" required>
+    <input class="casilla" type="number" name="poderDefensa" placeholder="Poder de Defensa" required>
+    <input class="casilla" type="text" name="fotografia" placeholder="URL de Fotografía" required>
+
+    <!-- Selecciones para estado -->
+    <label>¿Está vivo?</label>
+    <select class="casilla" name="vivo" required>
+        <option value="si">Sí</option>
+        <option value="no">No</option>
+    </select>
+
+    <label>¿Está muerto?</label>
+    <select class="casilla" name="muerto" required>
+        <option value="si">Sí</option>
+        <option value="no">No</option>
+    </select>
+
+    <label>¿Es villano?</label>
+    <select class="casilla" name="villano" required>
+        <option value="si">Sí</option>
+        <option value="no">No</option>
+    </select>
+
+    <label>¿Es héroe?</label>
+    <select class="casilla" name="heroe" required>
+        <option value="si">Sí</option>
+        <option value="no">No</option>
+    </select>
+
+    <label>Fecha de Creación</label>
+    <input class="casilla" type="date" name="fechaCreacion" required>
+
+    <button class="Registro" type="submit">Registrar Personaje</button>
+    </form>
+
+    <div class="link-registro">
+    <p><a href="#">Ya tengo personaje</a></p>
+    </div>
+</section>
+</body>
+</html>
