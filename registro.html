@@ -14,36 +14,36 @@
 <section class="form">
     <h1>Registrar Personaje</h1>
 
-    <form action="http://localhost:8080/registrar" method="post">
+    <form form id="registroPersonaje">
     <input class="casilla" type="text" name="nombre" placeholder="Nombre" required>
     <input class="casilla" type="number" name="cantidadVida" placeholder="Cantidad de Vida" required>
     <input class="casilla" type="number" name="poderAtaque" placeholder="Poder de Ataque" required>
     <input class="casilla" type="number" name="poderDefensa" placeholder="Poder de Defensa" required>
     <input class="casilla" type="text" name="fotografia" placeholder="URL de Fotografía" required>
 
-    <!-- Selecciones para estado -->
-    <label>¿Está vivo?</label>
-    <select class="casilla" name="vivo" required>
-        <option value="si">Sí</option>
-        <option value="no">No</option>
-    </select>
+    
+<label>¿Está vivo?</label>
+<select class="casilla" name="vivo" required>
+    <option value="true">Sí</option>
+    <option value="false">No</option>
+</select>
 
-    <label>¿Está muerto?</label>
-    <select class="casilla" name="muerto" required>
-        <option value="si">Sí</option>
-        <option value="no">No</option>
-    </select>
+<label>¿Está muerto?</label>
+<select class="casilla" name="muerto" required>
+    <option value="true">Sí</option>
+    <option value="false">No</option>
+</select>
 
-    <label>¿Es villano?</label>
-    <select class="casilla" name="villano" required>
-        <option value="si">Sí</option>
-        <option value="no">No</option>
-    </select>
+<label>¿Es villano?</label>
+<select class="casilla" name="villano" required>
+    <option value="true">Sí</option>
+    <option value="false">No</option>
+</select>
 
-    <label>¿Es héroe?</label>
-    <select class="casilla" name="heroe" required>
-        <option value="si">Sí</option>
-        <option value="no">No</option>
+<label>¿Es héroe?</label>
+<select class="casilla" name="heroe" required>
+    <option value="true">Sí</option>
+    <option value="false">No</option>
     </select>
 
     <label>Fecha de Creación</label>
@@ -56,5 +56,7 @@
     <p><a href="#">Ya tengo personaje</a></p>
     </div>
 </section>
+
+<script src="/form.js"></script>
 </body>
 </html>
