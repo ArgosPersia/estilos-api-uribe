@@ -14,7 +14,7 @@
         fechaCreacion: document.querySelector("[name='fechaCreacion']").value
     };
 
-    fetch("http://localhost:9090/personajes", {
+    fetch("http://localhost:9090/Personajes", {
         method: "POST",
         headers: {
         "Content-Type": "application/json"
