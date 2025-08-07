@@ -1,5 +1,5 @@
     document.getElementById("registroPersonaje").addEventListener("submit", function (event) {
-      event.preventDefault(); // evita que se recargue la página
+    event.preventDefault();
 
     const datos = {
         nombre: document.querySelector("[name='nombre']").value,
